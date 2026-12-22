@@ -3,7 +3,7 @@
   "mcpServers": {
     "one-good-engineer": {
       "type": "streamable-http",
-      "url": "https://mcp.onegoodengineer.pl/mcp",
+      "url": "https://mcp.onegoodengineer.pl/chatgpt",
       "extensions": {
         "com.openai": {
           "auth": {

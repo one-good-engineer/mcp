@@ -22,16 +22,19 @@ export function parseTarget(input: string): URL {
   } catch {
     throw new BadTarget("Give the full https address of the MCP endpoint, for example https://example.com/mcp.");
   }
-  const host = url.hostname.toLowerCase().replace(/\.$/, "");
+  const host = url.hostname.toLowerCase().replace(/\.+$/, "");
   if (url.protocol !== "https:" || url.port || url.username || url.password) throw new BadTarget("Only https addresses on the default port, without credentials, can be checked.");
   if (!host.includes(".") || host.startsWith("[") || /^[\d.]+$/.test(host) || /(^|\.)(localhost|local|internal|lan|home|arpa|test|invalid)$/.test(host)) throw new BadTarget("Only public hosts can be checked.");
   url.hash = "";
   return url;
 }
 
-type Reply = {status: number; message: Record<string, any> | null; session: string | null};
+type Reply = {status: number; message: Record<string, any> | null; session: string | null; challenge: string | null};
 
-async function readMessage(response: Response, id: number): Promise<Record<string, any> | null> {
+const readJson = (response: Response) => readMessage(response, null);
+
+/** Reads until the reply to `id` arrives. With a null id, reads one plain JSON object. */
+async function readMessage(response: Response, id: number | null): Promise<Record<string, any> | null> {
   if (!response.body) return null;
   const sse = (response.headers.get("content-type") ?? "").includes("text/event-stream");
   const reader = response.body.getReader();
@@ -41,7 +44,7 @@ async function readMessage(response: Response, id: number): Promise<Record<strin
   const parse = (raw: string) => {
     try {
       const value = JSON.parse(raw);
-      return value && typeof value === "object" && value.id === id ? value : null;
+      return value && typeof value === "object" && (id === null || value.id === id) ? value : null;
     } catch {
       return null;
     }
@@ -84,16 +87,16 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
     });
     const message = notify || !response.ok && response.status !== 400 && response.status !== 404 ? null : await readMessage(response, id);
     if (!message) await response.body?.cancel().catch(() => {});
-    return {status: response.status, message, session: response.headers.get("mcp-session-id")};
+    return {status: response.status, message, session: response.headers.get("mcp-session-id"), challenge: response.headers.get("www-authenticate")};
   };
 
-  const list = async (params: Record<string, unknown>, headers: Record<string, string>, protocol: string): Promise<RemoteServer | number> => {
+  const list = async (params: Record<string, unknown>, headers: Record<string, string>, protocol: string): Promise<RemoteServer | Reply> => {
     const tools: RemoteTool[] = [];
     let cursor: string | undefined;
     for (let page = 0; page < MAX_PAGES; page++) {
       const reply = await post("tools/list", {...params, ...(cursor ? {cursor} : {})}, headers);
       const batch = reply.message?.result?.tools;
-      if (!Array.isArray(batch)) return page ? {status: "listed", protocol, tools, complete: false} : reply.status;
+      if (!Array.isArray(batch)) return page ? {status: "listed", protocol, tools, complete: false} : reply;
       tools.push(...batch.filter((tool) => tool && typeof tool === "object"));
       cursor = reply.message?.result?.nextCursor;
       if (typeof cursor !== "string" || !cursor) return {status: "listed", protocol, tools, complete: true};
@@ -101,13 +104,27 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
     return {status: "listed", protocol, tools, complete: false};
   };
 
-  const signIn = async (): Promise<RemoteServer> => {
-    const base = "/.well-known/oauth-protected-resource";
-    const probes = [...new Set([`${base}${target.pathname === "/" ? "" : target.pathname}`, base])].map(async (path) => {
-      const response = await send(new URL(path, target.origin).href, {redirect: "manual", signal: AbortSignal.timeout(TIMEOUT_MS)});
-      const json = (response.headers.get("content-type") ?? "").includes("json");
-      await response.body?.cancel().catch(() => {});
-      return response.status === 200 && json;
+  const needsSignIn = (reply: Reply) => reply.status === 401 || (reply.status === 403 && reply.challenge !== null);
+
+  const signIn = async (challenge: string | null): Promise<RemoteServer> => {
+    const base = `${target.origin}/.well-known/oauth-protected-resource`;
+    const addresses = new Set([`${base}${target.pathname === "/" ? "" : target.pathname}`, base]);
+    const announced = challenge?.match(/resource_metadata="([^"]+)"/)?.[1];
+    if (announced) {
+      try {
+        addresses.add(parseTarget(announced).href);
+      } catch {
+        // A metadata address we would not fetch for a user is not fetched for a server either.
+      }
+    }
+    const probes = [...addresses].map(async (address) => {
+      const response = await send(address, {redirect: "manual", signal: AbortSignal.timeout(TIMEOUT_MS)});
+      if (response.status !== 200) {
+        await response.body?.cancel().catch(() => {});
+        return false;
+      }
+      const metadata = await readJson(response);
+      return typeof metadata?.resource === "string" && Array.isArray(metadata.authorization_servers);
     });
     const results = await Promise.allSettled(probes);
     return {status: "sign-in", resourceMetadata: results.some((result) => result.status === "fulfilled" && result.value)};
@@ -116,20 +133,20 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
   const clientInfo = {name: "mcp-directory-check", version: "1.0.0"};
   try {
     const hello = await post("initialize", {protocolVersion: LEGACY, capabilities: {}, clientInfo}, {});
-    if (hello.status === 401 || hello.status === 403) return await signIn();
+    if (needsSignIn(hello)) return await signIn(hello.challenge);
     if (hello.status >= 300 && hello.status < 400) return {status: "failed", reason: "The address redirects. Give the final MCP endpoint."};
     const agreed = hello.message?.result?.protocolVersion;
     if (typeof agreed === "string" && /^\d{4}-\d{2}-\d{2}$/.test(agreed)) {
       const headers = {"mcp-protocol-version": agreed, ...(hello.session ? {"mcp-session-id": hello.session} : {})};
       await post("notifications/initialized", {}, headers, true);
       const listed = await list({}, headers, agreed);
-      if (typeof listed !== "number") return listed;
-      return listed === 401 || listed === 403 ? await signIn() : {status: "failed", reason: `The handshake worked, but tools/list returned no tools (HTTP ${listed}).`};
+      if (!("message" in listed)) return listed;
+      return needsSignIn(listed) ? await signIn(listed.challenge) : {status: "failed", reason: `The handshake worked, but tools/list returned no tools (HTTP ${listed.status}).`};
     }
     const meta = {"io.modelcontextprotocol/protocolVersion": MODERN, "io.modelcontextprotocol/clientInfo": clientInfo, "io.modelcontextprotocol/clientCapabilities": {}};
     const modern = await list({_meta: meta}, {"mcp-protocol-version": MODERN, "mcp-method": "tools/list"}, MODERN);
-    if (typeof modern !== "number") return modern;
-    return modern === 401 || modern === 403 ? await signIn() : {status: "failed", reason: `No MCP response at this address (HTTP ${hello.status}).`};
+    if (!("message" in modern)) return modern;
+    return needsSignIn(modern) ? await signIn(modern.challenge) : {status: "failed", reason: `No MCP response at this address (HTTP ${hello.status}).`};
   } catch (error) {
     if (error instanceof Error && error.message.startsWith("The response")) return {status: "failed", reason: error.message};
     const timedOut = error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError");

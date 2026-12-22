@@ -10,7 +10,7 @@ description: Prepare an MCP server for submission to the Claude Connectors Direc
 3. If the server's code is in the workspace, find where tools are registered and fix what failed:
    - `title`: a short name a person would recognise.
    - `readOnlyHint`: true only if the call changes nothing, anywhere.
-   - `destructiveHint`: true if the call can delete or overwrite.
+   - `destructiveHint`: true if the call modifies or deletes data.
    - `openWorldHint`: true if the call reaches systems outside the product.
    Set each from what the code does. Clients skip confirmation for read-only tools, so a wrong hint is worse than a missing one.
 4. Read each tool description as the model would. It should open with the user's situation ("Use this when the user asks...") and state what the tool cannot do. Remove promotion and instructions to call unrelated tools.

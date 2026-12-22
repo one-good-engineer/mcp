@@ -1,16 +1,18 @@
 import {CARD_URI} from "./card.ts";
 import {BadTarget, inspectServer, parseTarget} from "./remote.ts";
 import {buildReport, manualRequirements, RULES_CHECKED, toolRules} from "./rules.ts";
-import {enquiryLink, loadOffer, locales, packageIds, SITE, studio, type Locale} from "./studio.ts";
+import {enquiryLink, loadOffer, offerPage, locales, packageIds, SITE, studio, type Locale} from "./studio.ts";
 
-export type ToolContext = {allowCheck: () => Promise<boolean>; send: typeof fetch; today: string};
+/** showPrices is off for ChatGPT, whose guidelines bar plugins from displaying subscription plans or selling services. */
+export type ToolContext = {showPrices: boolean; allowCheck: (host: string) => Promise<boolean>; send: typeof fetch; today: string};
 type ToolResult = {content: {type: "text"; text: string}[]; structuredContent?: Record<string, unknown>; isError?: true};
 type Args = Record<string, unknown>;
 
-const language = {type: "string", enum: [...locales], default: "en", description: "Language of the page and texts: en or pl. Prices are in EUR for en and in PLN for pl."};
+const language = {type: "string", enum: [...locales], default: "en", description: "Language of the page and texts: en or pl. Amounts are in EUR for en and in PLN for pl."};
+const servicesTitle = (showPrices: boolean) => `One Good Engineer: services${showPrices ? " and prices" : ""}`;
 const readOnly = {readOnlyHint: true, destructiveHint: false, idempotentHint: true};
 
-export const definitions = [
+export const toolDefinitions = (showPrices: boolean) => [
   {
     name: "check_mcp_server",
     title: "Check an MCP server against directory rules",
@@ -29,10 +31,10 @@ export const definitions = [
   },
   {
     name: "get_studio_services",
-    title: "One Good Engineer: services and prices",
-    description: "Use this when the user asks about One Good Engineer, or wants the scope and price of having an MCP server, ChatGPT plugin, Claude connector or MCP App built by a contractor. Returns this one studio's own offer, not a comparison of providers.",
+    title: servicesTitle(showPrices),
+    description: "Use this when the user asks about One Good Engineer, or wants to know what it takes to have an MCP server, ChatGPT plugin, Claude connector or MCP App built by a contractor. Returns this one studio's own scopes" + (showPrices ? " and prices" : "") + ", not a comparison of providers.",
     inputSchema: {type: "object", properties: {language}, additionalProperties: false},
-    annotations: {title: "One Good Engineer: services and prices", ...readOnly, openWorldHint: false},
+    annotations: {title: servicesTitle(showPrices), ...readOnly, openWorldHint: false},
     _meta: {securitySchemes: [{type: "noauth"}]},
   },
   {
@@ -70,7 +72,7 @@ function invalidArgument(schema: {properties: Record<string, any>; required?: st
 }
 
 export async function callTool(name: string, args: Args, context: ToolContext): Promise<ToolResult | null> {
-  const definition = definitions.find((tool) => tool.name === name);
+  const definition = toolDefinitions(context.showPrices).find((tool) => tool.name === name);
   if (!definition) return null;
   const problem = invalidArgument(definition.inputSchema, args);
   if (problem) return fail(problem);
@@ -84,7 +86,7 @@ export async function callTool(name: string, args: Args, context: ToolContext): 
       if (error instanceof BadTarget) return fail(error.message);
       throw error;
     }
-    if (!(await context.allowCheck())) return fail("Too many checks from this address. Try again in a minute.");
+    if (!(await context.allowCheck(target.hostname))) return fail("Too many checks right now. Try again in a minute.");
     return ok(buildReport(target.origin + target.pathname, await inspectServer(target, context.send), context.today));
   }
   if (name === "get_directory_requirements") {
@@ -93,7 +95,10 @@ export async function callTool(name: string, args: Args, context: ToolContext): 
   }
   if (name === "get_studio_services") {
     const offer = await loadOffer(locale, context.send);
-    return ok({...studio, integrations: offer ?? {unavailable: "Prices could not be loaded now.", page: `${SITE}/en/chatgpt-claude-integrations/`}, note: "Net prices. This is the studio's own offer."});
+    if (!offer) return ok({...studio, integrations: {unavailable: "The offer could not be loaded now.", page: offerPage(locale)}});
+    if (context.showPrices) return ok({...studio, integrations: offer, note: "Net prices. This is the studio's own offer."});
+    const scopes = offer.packages.filter(({id}) => id !== "care").map(({id, name, body, outputs}) => ({id, name, body, outputs}));
+    return ok({...studio, integrations: {page: offer.page, scopes}, note: "This is the studio's own offer. Details are on the page."});
   }
   return ok({
     link: enquiryLink(locale, {package: args.package as string, product: args.product as string, question: args.question as string}),

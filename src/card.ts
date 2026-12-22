@@ -14,12 +14,14 @@ const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text
 const names={claude:"Claude",chatgpt:"ChatGPT"};
 function draw(r){if(!r||!Array.isArray(r.findings))return;$("h").textContent=r.address;$("s").textContent=r.summary;$("l").replaceChildren(...r.findings.map(f=>{const li=el("li",""),d=el("div",f.requirement);
 d.append(el("small",names[f.platform]+(f.passed?"":" · "+f.failingCount+" failing: "+f.failingTools.join(", ")+(f.failingCount>f.failingTools.length?" and more":""))));li.append(el("b",f.passed?"Pass":"Fail",f.passed?"ok":"no"),d);return li}));$("b").hidden=false;size()}
+const stop=t=>{$("h").textContent="Not checked";$("s").textContent=t;$("l").replaceChildren();size()};
 const size=()=>send({method:"ui/notifications/size-changed",params:{width:document.body.scrollWidth,height:document.documentElement.offsetHeight}});
 const theme=c=>{if(c&&(c.theme==="dark"||c.theme==="light"))document.documentElement.style.colorScheme=c.theme};
 $("b").onclick=()=>send({id:2,method:"ui/open-link",params:{url:"https://onegoodengineer.pl/en/blog/product-in-chatgpt-claude-gemini/?utm_source=mcp&utm_medium=card"}});
 addEventListener("message",e=>{if(e.source!==parent)return;const m=e.data;if(!m||m.jsonrpc!=="2.0")return;
 if(m.id===1&&m.result){theme(m.result.hostContext);send({method:"ui/notifications/initialized",params:{}});size()}
-else if(m.method==="ui/notifications/tool-result")draw(m.params&&m.params.structuredContent);
+else if(m.method==="ui/notifications/tool-result"){const p=m.params||{};if(p.structuredContent)draw(p.structuredContent);else stop(p.content&&p.content[0]&&p.content[0].text||"No result.")}
+else if(m.method==="ui/notifications/tool-cancelled")stop("The check was cancelled.");
 else if(m.method==="ui/notifications/host-context-changed")theme(m.params);
 else if(m.method==="ping"||m.method==="ui/resource-teardown")send({id:m.id,result:{}})});
 send({id:1,method:"ui/initialize",params:{protocolVersion:"2026-01-26",appInfo:{name:"One Good Engineer",version:"1.0.0"},appCapabilities:{}}});

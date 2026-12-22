@@ -25,7 +25,7 @@ await write("plugins/openai/plugin.json", {
 });
 await write("plugins/openai/mcp.json", {
   $schema: "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
-  mcpServers: {[name]: {type: "streamable-http", url, extensions: {"com.openai": {auth: {type: "none"}}}}},
+  mcpServers: {[name]: {type: "streamable-http", url: url.replace(/\/mcp$/, "/chatgpt"), extensions: {"com.openai": {auth: {type: "none"}}}}},
 });
 await write("server.json", {
   $schema: "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json", name: "io.github.one-good-engineer/mcp", title: "One Good Engineer",

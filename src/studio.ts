@@ -8,13 +8,15 @@ export type Offer = {page: string; packages: OfferPackage[]};
 
 const pages = {en: "/en/chatgpt-claude-integrations/", pl: "/integracje-chatgpt-claude/"} as const;
 
+export const offerPage = (locale: Locale) => SITE + pages[locale];
+
 /** The site publishes offer.json from the same file its page renders, so prices have one source. */
 export async function loadOffer(locale: Locale, send: typeof fetch = fetch): Promise<Offer | null> {
   try {
     const response = await send(`${SITE}/offer.json`, {signal: AbortSignal.timeout(5000), cf: {cacheTtl: 600, cacheEverything: true}} as RequestInit);
     if (!response.ok) return null;
     const packages = ((await response.json()) as Record<string, unknown>)[locale];
-    return Array.isArray(packages) && packages.length ? {page: SITE + pages[locale], packages: packages as OfferPackage[]} : null;
+    return Array.isArray(packages) && packages.length ? {page: offerPage(locale), packages: packages as OfferPackage[]} : null;
   } catch {
     return null;
   }
