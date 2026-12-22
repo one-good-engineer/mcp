@@ -1,0 +1,23 @@
+name = "one-good-engineer"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Privacy policy: questions and checked addresses are not stored.
+[observability]
+enabled = false
+
+[vars]
+# Token shown by the OpenAI submission portal. Served at /.well-known/openai-apps-challenge.
+OPENAI_CHALLENGE = ""
+
+[[ratelimits]]
+name = "CALLS"
+namespace_id = "2001"
+simple = { limit = 60, period = 60 }
+
+# Every check makes requests to somebody else's server, so it has its own, lower limit.
+[[ratelimits]]
+name = "CHECKS"
+namespace_id = "2002"
+simple = { limit = 6, period = 60 }

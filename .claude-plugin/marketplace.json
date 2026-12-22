@@ -1,0 +1,8 @@
+{
+  "name": "one-good-engineer",
+  "description": "Tools for people who publish MCP servers.",
+  "owner": { "name": "One Good Engineer" },
+  "plugins": [
+    { "name": "one-good-engineer", "source": "./plugins/claude", "description": "Check an MCP server against directory rules and prepare the submission." }
+  ]
+}

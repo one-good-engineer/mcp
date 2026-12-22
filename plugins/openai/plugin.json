@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "one-good-engineer",
+  "version": "1.0.0",
+  "description": "Check an MCP server against the published rules of the Claude and ChatGPT directories, fix what fails and prepare the submission.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "One Good Engineer",
+        "shortDescription": "Check your MCP server",
+        "longDescription": "Check an MCP server against the published rules of the Claude and ChatGPT directories, fix what fails and prepare the submission.",
+        "developerName": "One Good Engineer",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "websiteURL": "https://onegoodengineer.pl/en/plugin/",
+        "supportURL": "https://onegoodengineer.pl/en/plugin/#support",
+        "privacyPolicyURL": "https://onegoodengineer.pl/en/privacy/",
+        "termsOfServiceURL": "https://onegoodengineer.pl/en/plugin/#terms",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

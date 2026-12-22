@@ -1,0 +1,14 @@
+{
+  "name": "one-good-engineer",
+  "version": "1.0.0",
+  "description": "Check an MCP server against the published rules of the Claude and ChatGPT directories, fix what fails and prepare the submission.",
+  "author": { "name": "One Good Engineer", "url": "https://onegoodengineer.pl" },
+  "homepage": "https://onegoodengineer.pl/en/plugin/",
+  "repository": "https://github.com/one-good-engineer/mcp",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "documentationUrl": "https://onegoodengineer.pl/en/plugin/",
+  "supportUrl": "https://onegoodengineer.pl/en/plugin/#support",
+  "privacyPolicyUrl": "https://onegoodengineer.pl/en/privacy/",
+  "termsOfServiceUrl": "https://onegoodengineer.pl/en/plugin/#terms"
+}

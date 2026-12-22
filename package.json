@@ -1,0 +1,20 @@
+{
+  "name": "one-good-engineer-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "wrangler dev --local --port 8797",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "sync": "node scripts/sync-openai-plugin.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "@types/node": "^22.19.19",
+    "typescript": "~5.9.3",
+    "wrangler": "^4.92.0"
+  }
+}

@@ -1,0 +1,36 @@
+# One Good Engineer: MCP server and plugins
+
+A public MCP server that checks whether another MCP server meets the published rules of the Claude and ChatGPT directories. It also answers questions about the services of [One Good Engineer](https://onegoodengineer.pl/en/), the studio that runs it.
+
+```text
+https://mcp.onegoodengineer.pl/mcp
+```
+
+No sign-in and no key. [Install instructions and terms](https://onegoodengineer.pl/en/plugin/).
+
+| Tool | What it does |
+|---|---|
+| `check_mcp_server` | Reads a public server's tool list and reports missing titles and annotations. Never calls its tools. Shows the result as an MCP App card |
+| `get_directory_requirements` | Lists submission requirements with a source for each |
+| `get_studio_services` | Returns the studio's services and prices |
+| `prepare_enquiry` | Returns a prefilled link to the contact form. Sends nothing |
+
+## Claude Code
+
+```bash
+claude plugin marketplace add one-good-engineer/mcp
+claude plugin install one-good-engineer@one-good-engineer
+```
+
+## Development
+
+```bash
+npm install
+npm test
+npm run dev    # http://localhost:8797/mcp
+npm run sync   # regenerates the OpenAI package, .mcp.json and server.json
+```
+
+The server address is stored in `endpoint.json`. Prices come from `https://onegoodengineer.pl/offer.json`. When a directory changes its rules, update `src/rules.ts` and `RULES_CHECKED` together.
+
+MIT licensed.
