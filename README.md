@@ -24,6 +24,26 @@ claude plugin marketplace add one-good-engineer/mcp
 claude plugin install one-good-engineer@one-good-engineer
 ```
 
+## GitHub Action
+
+Fails the build when a tool lacks the title or annotations that the Claude and ChatGPT directories require, or has a name longer than 64 characters. It reads the tool list and never calls a tool. Start your server first, then point the action at it:
+
+```yaml
+- run: npm start &
+- uses: one-good-engineer/mcp@check-v1
+  with:
+    url: http://localhost:3000/mcp
+```
+
+| Input | Default | Meaning |
+|---|---|---|
+| `url` | required | Address of the Streamable HTTP endpoint |
+| `platform` | `both` | `claude`, `chatgpt` or `both` |
+| `token` | none | Bearer token, sent only to the endpoint |
+| `wait` | `30` | Seconds to keep trying while the server starts |
+
+A server that cannot be checked also fails the build. Servers that only speak stdio are not supported. Passing does not predict directory approval.
+
 ## Research
 
 [`research/`](research) holds a survey of tool annotations on 455 public servers. 36% had the titles and annotations that both directories require. [Read the results](https://onegoodengineer.pl/en/blog/mcp-tool-annotations-survey/).

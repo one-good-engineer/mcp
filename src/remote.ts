@@ -97,7 +97,8 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
       const reply = await post("tools/list", {...params, ...(cursor ? {cursor} : {})}, headers);
       const batch = reply.message?.result?.tools;
       if (!Array.isArray(batch)) return page ? {status: "listed", protocol, tools, complete: false} : reply;
-      tools.push(...batch.filter((tool) => tool && typeof tool === "object"));
+      // A malformed entry stays as an empty tool, so it fails the rules instead of disappearing.
+      tools.push(...batch.map((tool) => (tool && typeof tool === "object" ? tool : {})));
       cursor = reply.message?.result?.nextCursor;
       if (typeof cursor !== "string" || !cursor) return {status: "listed", protocol, tools, complete: true};
     }

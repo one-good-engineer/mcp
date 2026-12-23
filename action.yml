@@ -1,0 +1,22 @@
+name: MCP directory check
+description: Fail the build when an MCP tool lacks the title or annotations that the Claude and ChatGPT directories require.
+author: One Good Engineer
+branding:
+  icon: check-square
+  color: green
+inputs:
+  url:
+    description: Address of the MCP endpoint. It may be local, for example http://localhost:3000/mcp.
+    required: true
+  platform:
+    description: "Whose rules to apply: claude, chatgpt or both."
+    default: both
+  token:
+    description: Bearer token, if the server requires sign-in. It is sent only to the endpoint. Pass it from a secret.
+    default: ""
+  wait:
+    description: How many seconds to keep trying while the server starts.
+    default: "30"
+runs:
+  using: node24
+  main: action/check.ts
