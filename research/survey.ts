@@ -1,5 +1,5 @@
 // Draws a random sample of remote servers from the official MCP Registry and applies the same rules as check_mcp_server.
-// Handshake and tools/list only, one server per site. Usage: node research/survey.ts <sample size> <seed> <output dir>
+// Handshake and tools/list only, one server per site (the last two labels of the host name). Usage: node research/survey.ts <sample size> <seed> <output dir>
 import {readFile, writeFile} from "node:fs/promises";
 import {inspectServer, parseTarget} from "../src/remote.ts";
 import {toolRules} from "../src/rules.ts";
@@ -48,20 +48,22 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 const {entries, total} = await frame();
-const sites = new Set<string>();
 const site = (url: string) => new URL(url).hostname.split(".").slice(-2).join(".");
-const sample = shuffle(entries).filter(({url}) => {
+const sites = new Map<string, Entry[]>();
+for (const entry of entries) {
   try {
-    parseTarget(url);
+    parseTarget(entry.url);
   } catch {
-    return false;
+    continue;
   }
-  return !sites.has(site(url)) && sites.add(site(url));
-}).slice(0, size);
+  sites.set(site(entry.url), [...(sites.get(site(entry.url)) ?? []), entry]);
+}
+// Every site has the same chance, however many servers it published.
+const sample = shuffle([...sites.values()]).slice(0, size).map((group) => shuffle(group)[0]!);
 
 const results: Record<string, unknown>[] = [];
 const queue = [...sample];
-await Promise.all(Array.from({length: 16}, async () => {
+await Promise.all(Array.from({length: 40}, async () => {
   for (let entry = queue.shift(); entry; entry = queue.shift()) {
     const server = await inspectServer(new URL(entry.url));
     if (server.status !== "listed" || !server.tools.length) {
@@ -73,7 +75,7 @@ await Promise.all(Array.from({length: 16}, async () => {
     results.push({...entry, outcome: "listed", tools: server.tools.length, complete: server.complete, failing, unannotated});
   }
 }));
-await writeFile(`${out}/results.json`, JSON.stringify({seed, date: new Date().toISOString().slice(0, 10), registryActive: total, eligible: entries.length, sites: new Set(entries.map(({url}) => site(url))).size, results}));
+await writeFile(`${out}/results.json`, JSON.stringify({seed, date: new Date().toISOString().slice(0, 10), registryActive: total, eligible: entries.length, sites: sites.size, results}));
 
 const count = (outcome: string) => results.filter((item) => item.outcome === outcome).length;
 const listed = results.filter((item) => item.outcome === "listed") as any[];
