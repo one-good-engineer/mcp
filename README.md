@@ -24,6 +24,10 @@ claude plugin marketplace add one-good-engineer/mcp
 claude plugin install one-good-engineer@one-good-engineer
 ```
 
+## Research
+
+[`research/`](research) holds a survey of tool annotations on 455 public servers. 36% had the titles and annotations that both directories require. [Read the results](https://onegoodengineer.pl/en/blog/mcp-tool-annotations-survey/).
+
 ## Development
 
 ```bash
