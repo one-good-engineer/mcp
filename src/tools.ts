@@ -40,7 +40,7 @@ export const toolDefinitions = (showPrices: boolean) => [
   {
     name: "prepare_enquiry",
     title: "Prepare an enquiry to One Good Engineer",
-    description: "Use this when the user wants to contact One Good Engineer about a project. Returns a link to the contact form with the project details filled in. Sends nothing: the user reviews the form, adds their own contact details and submits it. Do not include personal data.",
+    description: "Use this when the user wants to contact One Good Engineer about a project. Returns a link to the contact form with the project details filled in. Sends nothing: the user reviews the form, adds their own contact details and submits it.",
     inputSchema: {
       type: "object",
       properties: {
