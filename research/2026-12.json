@@ -1,0 +1,4553 @@
+{
+"date": "2026-12-23",
+"seed": 20261223,
+"registryActive": 102336,
+"eligible": 66962,
+"sites": 39691,
+"rows": [
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 134,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 16,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 17,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 21,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 31,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 38,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 40,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 96,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 11,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 15,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 1,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 350,
+"failing": {
+"claude-title": 350,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 6,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 7,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 25,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 1,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 31,
+"failing": {
+"claude-title": 0,
+"claude-hints": 10,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 33,
+"failing": {
+"claude-title": 0,
+"claude-hints": 12,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 44,
+"failing": {
+"claude-title": 0,
+"claude-hints": 12,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 20,
+"claude-hints": 12,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 21,
+"failing": {
+"claude-title": 0,
+"claude-hints": 13,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 54,
+"failing": {
+"claude-title": 0,
+"claude-hints": 14,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 29,
+"failing": {
+"claude-title": 29,
+"claude-hints": 15,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 51,
+"failing": {
+"claude-title": 0,
+"claude-hints": 16,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 14,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 19,
+"failing": {
+"claude-title": 19,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 63,
+"failing": {
+"claude-title": 0,
+"claude-hints": 23,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 16,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 77,
+"failing": {
+"claude-title": 0,
+"claude-hints": 35,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 9,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 66,
+"failing": {
+"claude-title": 66,
+"claude-hints": 47,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 37,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 14,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 14,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 19,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 44,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 0,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 0,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 0,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 23,
+"failing": {
+"claude-title": 0,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 38,
+"failing": {
+"claude-title": 0,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 0,
+"claude-hints": 9,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 35,
+"failing": {
+"claude-title": 0,
+"claude-hints": 9,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 0,
+"claude-hints": 9,
+"claude-name": 0,
+"chatgpt-hints": 0
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 38,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 1,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 1,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 1,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 1,
+"failing": {
+"claude-title": 1,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 1
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 27,
+"failing": {
+"claude-title": 0,
+"claude-hints": 11,
+"claude-name": 0,
+"chatgpt-hints": 10
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 11
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 11
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 11,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 11
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 114,
+"failing": {
+"claude-title": 0,
+"claude-hints": 54,
+"claude-name": 0,
+"chatgpt-hints": 114
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 12
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 23,
+"failing": {
+"claude-title": 0,
+"claude-hints": 10,
+"claude-name": 0,
+"chatgpt-hints": 12
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 12,
+"claude-hints": 12,
+"claude-name": 0,
+"chatgpt-hints": 12
+},
+"unannotated": 12
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 13
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 13,
+"failing": {
+"claude-title": 13,
+"claude-hints": 13,
+"claude-name": 0,
+"chatgpt-hints": 13
+},
+"unannotated": 13
+},
+{
+"outcome": "listed",
+"tools": 14,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 14
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 30,
+"failing": {
+"claude-title": 0,
+"claude-hints": 14,
+"claude-name": 0,
+"chatgpt-hints": 14
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 18,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 14
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 0,
+"claude-hints": 15,
+"claude-name": 0,
+"chatgpt-hints": 15
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 15,
+"claude-hints": 15,
+"claude-name": 0,
+"chatgpt-hints": 15
+},
+"unannotated": 15
+},
+{
+"outcome": "listed",
+"tools": 15,
+"failing": {
+"claude-title": 15,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 15
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 159,
+"failing": {
+"claude-title": 159,
+"claude-hints": 159,
+"claude-name": 0,
+"chatgpt-hints": 159
+},
+"unannotated": 159
+},
+{
+"outcome": "listed",
+"tools": 36,
+"failing": {
+"claude-title": 0,
+"claude-hints": 12,
+"claude-name": 0,
+"chatgpt-hints": 17
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 17,
+"failing": {
+"claude-title": 17,
+"claude-hints": 17,
+"claude-name": 0,
+"chatgpt-hints": 17
+},
+"unannotated": 17
+},
+{
+"outcome": "listed",
+"tools": 17,
+"failing": {
+"claude-title": 17,
+"claude-hints": 17,
+"claude-name": 0,
+"chatgpt-hints": 17
+},
+"unannotated": 17
+},
+{
+"outcome": "listed",
+"tools": 17,
+"failing": {
+"claude-title": 17,
+"claude-hints": 17,
+"claude-name": 0,
+"chatgpt-hints": 17
+},
+"unannotated": 17
+},
+{
+"outcome": "listed",
+"tools": 18,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 18
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 19,
+"failing": {
+"claude-title": 0,
+"claude-hints": 19,
+"claude-name": 0,
+"chatgpt-hints": 19
+},
+"unannotated": 19
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 2,
+"failing": {
+"claude-title": 2,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 2
+},
+"unannotated": 2
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 20
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 20,
+"claude-hints": 20,
+"claude-name": 0,
+"chatgpt-hints": 20
+},
+"unannotated": 20
+},
+{
+"outcome": "listed",
+"tools": 20,
+"failing": {
+"claude-title": 20,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 20
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 36,
+"failing": {
+"claude-title": 0,
+"claude-hints": 10,
+"claude-name": 0,
+"chatgpt-hints": 22
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 24,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 24
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 25,
+"failing": {
+"claude-title": 25,
+"claude-hints": 25,
+"claude-name": 0,
+"chatgpt-hints": 25
+},
+"unannotated": 25
+},
+{
+"outcome": "listed",
+"tools": 88,
+"failing": {
+"claude-title": 0,
+"claude-hints": 46,
+"claude-name": 0,
+"chatgpt-hints": 27
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 29,
+"failing": {
+"claude-title": 29,
+"claude-hints": 29,
+"claude-name": 0,
+"chatgpt-hints": 29
+},
+"unannotated": 29
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 65,
+"failing": {
+"claude-title": 0,
+"claude-hints": 15,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 0,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 3,
+"failing": {
+"claude-title": 3,
+"claude-hints": 3,
+"claude-name": 0,
+"chatgpt-hints": 3
+},
+"unannotated": 3
+},
+{
+"outcome": "listed",
+"tools": 33,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 33
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 42,
+"failing": {
+"claude-title": 0,
+"claude-hints": 13,
+"claude-name": 0,
+"chatgpt-hints": 34
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 1
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 0,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 4
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 4
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 4
+},
+{
+"outcome": "listed",
+"tools": 4,
+"failing": {
+"claude-title": 4,
+"claude-hints": 4,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 4
+},
+{
+"outcome": "listed",
+"tools": 12,
+"failing": {
+"claude-title": 0,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 4
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 41,
+"failing": {
+"claude-title": 41,
+"claude-hints": 41,
+"claude-name": 0,
+"chatgpt-hints": 41
+},
+"unannotated": 41
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 58,
+"failing": {
+"claude-title": 5,
+"claude-hints": 28,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 5,
+"failing": {
+"claude-title": 5,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 5
+},
+"unannotated": 5
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 2,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 0,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 6,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 6,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 6,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 6,
+"failing": {
+"claude-title": 6,
+"claude-hints": 6,
+"claude-name": 0,
+"chatgpt-hints": 6
+},
+"unannotated": 6
+},
+{
+"outcome": "listed",
+"tools": 63,
+"failing": {
+"claude-title": 63,
+"claude-hints": 63,
+"claude-name": 0,
+"chatgpt-hints": 63
+},
+"unannotated": 63
+},
+{
+"outcome": "listed",
+"tools": 72,
+"failing": {
+"claude-title": 0,
+"claude-hints": 5,
+"claude-name": 0,
+"chatgpt-hints": 65
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 0,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 7,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 7,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 7,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 7,
+"failing": {
+"claude-title": 7,
+"claude-hints": 7,
+"claude-name": 0,
+"chatgpt-hints": 7
+},
+"unannotated": 7
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 0,
+"claude-hints": 0,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 8,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 8
+},
+{
+"outcome": "listed",
+"tools": 8,
+"failing": {
+"claude-title": 8,
+"claude-hints": 8,
+"claude-name": 0,
+"chatgpt-hints": 8
+},
+"unannotated": 8
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 9
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 10,
+"failing": {
+"claude-title": 0,
+"claude-hints": 1,
+"claude-name": 0,
+"chatgpt-hints": 9
+},
+"unannotated": 0
+},
+{
+"outcome": "listed",
+"tools": 9,
+"failing": {
+"claude-title": 9,
+"claude-hints": 9,
+"claude-name": 0,
+"chatgpt-hints": 9
+},
+"unannotated": 9
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "failed"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+},
+{
+"outcome": "sign-in"
+}
+]
+}
