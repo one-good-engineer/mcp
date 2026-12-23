@@ -8,6 +8,8 @@ https://mcp.onegoodengineer.pl/mcp
 
 No sign-in and no key. [Install instructions and terms](https://onegoodengineer.pl/en/plugin/).
 
+In Claude, add it from the [directory listing](https://claude.ai/directory/one-good-engineer). In any other client, paste the address above.
+
 | Tool | What it does |
 |---|---|
 | `check_mcp_server` | Reads a public server's tool list and reports missing titles and annotations. Never calls its tools. Shows the result as an MCP App card |
@@ -32,5 +34,7 @@ npm run sync   # regenerates the OpenAI package, .mcp.json and server.json
 ```
 
 The server address is stored in `endpoint.json`. Prices come from `https://onegoodengineer.pl/offer.json`. When a directory changes its rules, update `src/rules.ts` and `RULES_CHECKED` together.
+
+A release goes to the [MCP Registry](https://registry.modelcontextprotocol.io) when a `v*` tag is pushed. The tag must match `version` in `server.json`.
 
 MIT licensed.
