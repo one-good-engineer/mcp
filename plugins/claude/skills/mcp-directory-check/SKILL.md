@@ -6,7 +6,7 @@ description: Prepare an MCP server for submission to the Claude Connectors Direc
 # MCP directory check
 
 1. Ask for the public https address of the MCP endpoint if you do not have it. For a server that is not public yet, skip to step 3 and read its code.
-2. Call `check_mcp_server`. Treat `sign-in-required` and `not-checked` as unknown, never as a pass.
+2. Call `check_mcp_server`. Treat `not-checked` as unknown, never as a pass. With `sign-in-required` the findings cover sign-in only: fix those, then check the tools in the code, because they were not read.
 3. If the server's code is in the workspace, find where tools are registered and fix what failed:
    - `title`: a short name a person would recognise.
    - `readOnlyHint`: true only if the call changes nothing, anywhere.
