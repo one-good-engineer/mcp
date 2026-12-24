@@ -8,6 +8,10 @@ How many public MCP servers meet the tool rules of the Claude and ChatGPT direct
 
 `2026-12-signin.json` covers the 276 sampled servers that answered 401: whether they publish what a client needs to start an OAuth sign-in. Results: [MCP OAuth for Claude and ChatGPT](https://onegoodengineer.pl/en/blog/mcp-oauth-claude-chatgpt/). `node research/signin.ts <output folder>` runs it after the survey, and `python3 research/verify_signin.py <output folder>` repeats every server with a separate client. Both read public metadata only: they register no client and start no sign-in.
 
+## Size of tool definitions
+
+`2026-12-size.json` gives the number of tools on 453 of the servers and the characters in their names, descriptions and input schemas, which a client may have to give the model before the first question. Results: [MCP vs API](https://onegoodengineer.pl/en/blog/mcp-vs-api/). Run it with `node research/size.ts <output folder>`.
+
 ## Run it again
 
 ```bash
