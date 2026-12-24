@@ -1,10 +1,10 @@
 import {CARD_URI} from "./card.ts";
 import {BadTarget, inspectServer, parseTarget} from "./remote.ts";
-import {buildReport, manualRequirements, RULES_CHECKED, toolRules} from "./rules.ts";
+import {automaticRules, buildReport, manualRequirements, RULES_CHECKED} from "./rules.ts";
 import {enquiryLink, loadOffer, offerPage, locales, packageIds, SITE, studio, type Locale} from "./studio.ts";
 
 /** showPrices is off for ChatGPT, whose guidelines bar plugins from displaying subscription plans or selling services. */
-export type ToolContext = {showPrices: boolean; allowCheck: (host: string) => Promise<boolean>; send: typeof fetch; today: string};
+export type ToolContext = {showPrices: boolean; allowCheck: (host: string) => Promise<boolean>; allowHost: (host: string) => Promise<boolean>; send: typeof fetch; today: string};
 type ToolResult = {content: {type: "text"; text: string}[]; structuredContent?: Record<string, unknown>; isError?: true};
 type Args = Record<string, unknown>;
 
@@ -87,10 +87,10 @@ export async function callTool(name: string, args: Args, context: ToolContext): 
       throw error;
     }
     if (!(await context.allowCheck(target.hostname))) return fail("Too many checks right now. Try again in a minute.");
-    return ok(buildReport(target.origin + target.pathname, await inspectServer(target, context.send), context.today));
+    return ok(buildReport(target.origin + target.pathname, await inspectServer(target, context.send, context.allowHost), context.today));
   }
   if (name === "get_directory_requirements") {
-    const requirements = [...toolRules, ...manualRequirements].filter((item) => !args.platform || item.platform === args.platform).map(({platform, text, source}) => ({platform, requirement: text, source}));
+    const requirements = [...automaticRules, ...manualRequirements].filter((item) => !args.platform || item.platform === args.platform).map(({platform, text, source}) => ({platform, requirement: text, source}));
     return ok({rulesReadOn: RULES_CHECKED, requirements, guide: `${SITE}/en/blog/product-in-chatgpt-claude-gemini/`});
   }
   if (name === "get_studio_services") {

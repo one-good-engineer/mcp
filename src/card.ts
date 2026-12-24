@@ -13,7 +13,7 @@ const $=id=>document.getElementById(id),send=m=>parent.postMessage({jsonrpc:"2.0
 const el=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e};
 const names={claude:"Claude",chatgpt:"ChatGPT"};
 function draw(r){if(!r||!Array.isArray(r.findings))return;$("h").textContent=r.address;$("s").textContent=r.summary;$("l").replaceChildren(...r.findings.map(f=>{const li=el("li",""),d=el("div",f.requirement);
-d.append(el("small",names[f.platform]+(f.passed?"":" · "+f.failingCount+" failing: "+f.failingTools.join(", ")+(f.failingCount>f.failingTools.length?" and more":""))));li.append(el("b",f.passed?"Pass":"Fail",f.passed?"ok":"no"),d);return li}));$("b").hidden=false;size()}
+d.append(el("small",names[f.platform]+(f.passed||!f.failingCount?"":" · "+f.failingCount+" failing: "+f.failingTools.join(", ")+(f.failingCount>f.failingTools.length?" and more":""))));li.append(el("b",f.passed?"Pass":"Fail",f.passed?"ok":"no"),d);return li}));$("b").hidden=false;size()}
 const stop=t=>{$("h").textContent="Not checked";$("s").textContent=t;$("l").replaceChildren();size()};
 const size=()=>send({method:"ui/notifications/size-changed",params:{width:document.body.scrollWidth,height:document.documentElement.offsetHeight}});
 const theme=c=>{if(c&&(c.theme==="dark"||c.theme==="light"))document.documentElement.style.colorScheme=c.theme};

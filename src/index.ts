@@ -3,7 +3,7 @@ import {SITE} from "./studio.ts";
 import {callTool, toolDefinitions} from "./tools.ts";
 
 type Limiter = {limit: (options: {key: string}) => Promise<{success: boolean}>};
-export type Env = {OPENAI_CHALLENGE?: string; CALLS?: Limiter; CHECKS?: Limiter; TARGETS?: Limiter; ALL_CHECKS?: Limiter};
+export type Env = {OPENAI_CHALLENGE?: string; CALLS?: Limiter; CHECKS?: Limiter; TARGETS?: Limiter; ALL_CHECKS?: Limiter; SIGN_IN_HOSTS?: Limiter};
 
 const MODERN = "2026-07-28";
 const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
@@ -111,6 +111,7 @@ async function handleMcp(request: Request, env: Env, send: typeof fetch, showPri
     case "tools/call": {
       const result = await callTool(String(params.name), isRecord(params.arguments) ? params.arguments : {}, {
         showPrices, send,
+        allowHost: (host) => allowed(env.SIGN_IN_HOSTS, host, false),
         allowCheck: async (host) => (await Promise.all([allowed(env.CHECKS, client, false), allowed(env.TARGETS, host, false), allowed(env.ALL_CHECKS, "all", false)])).every(Boolean),
         today: new Date().toISOString().slice(0, 10),
       });

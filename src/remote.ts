@@ -7,9 +7,13 @@ const MODERN = "2026-07-28";
 const LEGACY = "2025-11-25";
 
 export type RemoteTool = {name?: unknown; title?: unknown; description?: unknown; annotations?: Record<string, unknown>; _meta?: Record<string, unknown>};
+/** null means the address did not answer properly, so the point is unknown. */
+type Known = boolean | null;
+/** registration: a client can identify itself without anyone creating it by hand. moreIssuers: ChatGPT would go on to try them. */
+export type SignIn = {status: "sign-in"; asksWith401: boolean; resourceMetadata: Known; resourceMatches: Known; s256: Known; registration: Known; moreIssuers: boolean};
 export type RemoteServer =
   | {status: "listed"; protocol: string; tools: RemoteTool[]; complete: boolean}
-  | {status: "sign-in"; resourceMetadata: boolean}
+  | SignIn
   | {status: "failed"; reason: string};
 
 export class BadTarget extends Error {}
@@ -28,6 +32,8 @@ export function parseTarget(input: string): URL {
   url.hash = "";
   return url;
 }
+
+const pathOf = (url: URL) => url.pathname.replace(/\/$/, "");
 
 type Reply = {status: number; message: Record<string, any> | null; session: string | null; challenge: string | null};
 
@@ -72,7 +78,7 @@ async function readMessage(response: Response, id: number | null): Promise<Recor
   }
 }
 
-export async function inspectServer(target: URL, send: typeof fetch = fetch): Promise<RemoteServer> {
+export async function inspectServer(target: URL, send: typeof fetch = fetch, allowHost: (host: string) => Promise<boolean> = async () => true): Promise<RemoteServer> {
   let nextId = 1;
   const deadline = AbortSignal.timeout(TIMEOUT_MS * 2);
 
@@ -107,34 +113,63 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
 
   const needsSignIn = (reply: Reply) => reply.status === 401 || (reply.status === 403 && reply.challenge !== null);
 
-  const signIn = async (challenge: string | null): Promise<RemoteServer> => {
-    const base = `${target.origin}/.well-known/oauth-protected-resource`;
-    const addresses = new Set([`${base}${target.pathname === "/" ? "" : target.pathname}`, base]);
-    const announced = challenge?.match(/resource_metadata="([^"]+)"/)?.[1];
-    if (announced) {
-      try {
-        addresses.add(parseTarget(announced).href);
-      } catch {
-        // A metadata address we would not fetch for a user is not fetched for a server either.
-      }
+  const hosts = new Map([[target.hostname, Promise.resolve(true)]]);
+  /** The document, null when there is none, or "unknown" when the host failed or was asked too often. */
+  const metadata = async (address: string): Promise<Record<string, any> | null | "unknown"> => {
+    let url: URL;
+    try {
+      url = parseTarget(address);
+    } catch {
+      return null;
     }
-    const probes = [...addresses].map(async (address) => {
-      const response = await send(address, {redirect: "manual", signal: AbortSignal.timeout(TIMEOUT_MS)});
-      if (response.status !== 200) {
-        await response.body?.cancel().catch(() => {});
-        return false;
-      }
-      const metadata = await readJson(response);
-      return typeof metadata?.resource === "string" && Array.isArray(metadata.authorization_servers);
-    });
-    const results = await Promise.allSettled(probes);
-    return {status: "sign-in", resourceMetadata: results.some((result) => result.status === "fulfilled" && result.value)};
+    if (!hosts.has(url.hostname)) hosts.set(url.hostname, allowHost(url.hostname));
+    if (!(await hosts.get(url.hostname))) return "unknown";
+    try {
+      const response = await send(url.href, {redirect: "manual", signal: AbortSignal.any([deadline, AbortSignal.timeout(TIMEOUT_MS)])});
+      if (response.status === 200) return await readJson(response);
+      await response.body?.cancel().catch(() => {});
+      // Redirects are not followed, so what a client would find behind one is unknown too.
+      return response.status >= 500 || response.status === 429 || (response.status >= 300 && response.status < 400) ? "unknown" : null;
+    } catch {
+      return "unknown";
+    }
+  };
+
+  /** Asks every address at once and keeps the first valid answer in the order a client would try them. */
+  const firstValid = async (addresses: string[], valid: (document: Record<string, any>) => boolean) => {
+    const answers = await Promise.all([...new Set(addresses)].map(metadata));
+    return answers.find((answer): answer is Record<string, any> => answer !== null && answer !== "unknown" && valid(answer)) ?? (answers.includes("unknown") ? "unknown" : null);
+  };
+
+  const signIn = async ({status, challenge}: Reply): Promise<RemoteServer> => {
+    const base = `${target.origin}/.well-known/oauth-protected-resource`;
+    const announced = challenge?.match(/resource_metadata="?([^",\s]+)/)?.[1];
+    // Clients guess the address only when the server names none.
+    const resource = await firstValid(announced ? [announced] : [`${base}${pathOf(target)}`, base], (document) => typeof document.resource === "string" && typeof document.authorization_servers?.[0] === "string");
+    const start = {status: "sign-in" as const, asksWith401: status === 401};
+    if (resource === "unknown") return {...start, resourceMetadata: null, resourceMatches: null, s256: null, registration: null, moreIssuers: false};
+    if (!resource) return {...start, resourceMetadata: false, resourceMatches: false, s256: false, registration: false, moreIssuers: false};
+    // Without a path, "https://a.example" and "https://a.example/" are the same address.
+    const sameAddress = [target.href, ...(target.pathname === "/" && !target.search ? [target.origin] : [])];
+    const found = {...start, resourceMetadata: true, resourceMatches: sameAddress.includes(resource.resource), moreIssuers: resource.authorization_servers.length > 1};
+    const [first] = resource.authorization_servers;
+    if (!URL.canParse(first)) return {...found, s256: false, registration: false};
+    const issuer = new URL(first);
+    const authorization = await firstValid(
+      [`${issuer.origin}/.well-known/oauth-authorization-server${pathOf(issuer)}`, `${issuer.origin}/.well-known/openid-configuration${pathOf(issuer)}`, `${issuer.origin}${pathOf(issuer)}/.well-known/openid-configuration`],
+      (document) => typeof document.authorization_endpoint === "string" && typeof document.token_endpoint === "string",
+    );
+    if (authorization === "unknown") return {...found, s256: null, registration: null};
+    if (!authorization) return {...found, s256: false, registration: false};
+    const lists = (name: string, ...values: string[]) => Array.isArray(authorization[name]) && values.some((value) => authorization[name].includes(value));
+    const clientDocument = authorization.client_id_metadata_document_supported === true && lists("token_endpoint_auth_methods_supported", "none", "private_key_jwt");
+    return {...found, s256: lists("code_challenge_methods_supported", "S256"), registration: typeof authorization.registration_endpoint === "string" || clientDocument};
   };
 
   const clientInfo = {name: "mcp-directory-check", version: "1.0.0"};
   try {
     const hello = await post("initialize", {protocolVersion: LEGACY, capabilities: {}, clientInfo}, {});
-    if (needsSignIn(hello)) return await signIn(hello.challenge);
+    if (needsSignIn(hello)) return await signIn(hello);
     if (hello.status >= 300 && hello.status < 400) return {status: "failed", reason: "The address redirects. Give the final MCP endpoint."};
     const agreed = hello.message?.result?.protocolVersion;
     if (typeof agreed === "string" && /^\d{4}-\d{2}-\d{2}$/.test(agreed)) {
@@ -142,12 +177,12 @@ export async function inspectServer(target: URL, send: typeof fetch = fetch): Pr
       await post("notifications/initialized", {}, headers, true);
       const listed = await list({}, headers, agreed);
       if (!("message" in listed)) return listed;
-      return needsSignIn(listed) ? await signIn(listed.challenge) : {status: "failed", reason: `The handshake worked, but tools/list returned no tools (HTTP ${listed.status}).`};
+      return needsSignIn(listed) ? await signIn(listed) : {status: "failed", reason: `The handshake worked, but tools/list returned no tools (HTTP ${listed.status}).`};
     }
     const meta = {"io.modelcontextprotocol/protocolVersion": MODERN, "io.modelcontextprotocol/clientInfo": clientInfo, "io.modelcontextprotocol/clientCapabilities": {}};
     const modern = await list({_meta: meta}, {"mcp-protocol-version": MODERN, "mcp-method": "tools/list"}, MODERN);
     if (!("message" in modern)) return modern;
-    return needsSignIn(modern) ? await signIn(modern.challenge) : {status: "failed", reason: `No MCP response at this address (HTTP ${hello.status}).`};
+    return needsSignIn(modern) ? await signIn(modern) : {status: "failed", reason: `No MCP response at this address (HTTP ${hello.status}).`};
   } catch (error) {
     if (error instanceof Error && error.message.startsWith("The response")) return {status: "failed", reason: error.message};
     const timedOut = error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError");

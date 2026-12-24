@@ -26,6 +26,62 @@ const stranger = (pages: object[][], seen: {method: string; session: string | nu
   return sse ? new Response(`event: message\r\ndata: ${text}\r\n\r\n`, {headers: {"content-type": "text/event-stream", "mcp-session-id": "s1"}}) : new Response(text, {headers: {"content-type": "application/json", "mcp-session-id": "s1"}});
 };
 
+test("a server with sign-in is checked for what a client needs to start", async () => {
+  const address = "https://shop.example.com/mcp";
+  const login = {authorization_endpoint: "https://login.example.com/a", token_endpoint: "https://login.example.com/t", registration_endpoint: "https://login.example.com/r", code_challenge_methods_supported: ["S256"]};
+  const good = {resource: address, authorization_servers: ["https://login.example.com/shop"]};
+  type Case = {resource?: object; login?: object | number; at?: string; status?: number; pointer?: string; limited?: boolean};
+  const check = async ({resource = good, login: document = login, at = "/.well-known/oauth-authorization-server/shop", status = 401, pointer, limited}: Case) => {
+    const asked: string[] = [];
+    const send: typeof fetch = async (input) => {
+      const url = String(input);
+      asked.push(url);
+      if (url === address) return new Response(null, {status, headers: {"www-authenticate": pointer ? `Bearer resource_metadata="${pointer}"` : "Bearer"}});
+      if (url === "https://shop.example.com/.well-known/oauth-protected-resource/mcp") return Response.json(resource);
+      if (url !== `https://login.example.com${at}`) return new Response(null, {status: 404});
+      return typeof document === "number" ? new Response(null, {status: document}) : Response.json(document);
+    };
+    const env = limited ? {SIGN_IN_HOSTS: {limit: async () => ({success: false})}} : {};
+    const report = (await call("check_mcp_server", {url: address}, send, env)).structuredContent;
+    return {asked, summary: report.summary, made: report.findings.length, failed: report.findings.filter((finding: any) => !finding.passed).map((finding: any) => finding.id)};
+  };
+  const failed = async (input: Case) => (await check(input)).failed;
+  const pkce = ["claude-signin-pkce", "chatgpt-signin-pkce"];
+
+  assert.deepEqual(await failed({}), []);
+  assert.deepEqual(await failed({at: "/shop/.well-known/openid-configuration"}), []);
+  assert.deepEqual(await failed({status: 403}), ["claude-signin-401"]);
+  assert.deepEqual(await failed({resource: {...good, resource: "https://shop.example.com"}}), ["claude-signin-resource"]);
+  assert.deepEqual(await failed({login: {...login, code_challenge_methods_supported: ["plain"]}}), pkce);
+  assert.deepEqual(await failed({at: "/nowhere"}), pkce);
+  assert.deepEqual(await failed({at: "/nowhere", resource: {...good, authorization_servers: [...good.authorization_servers, "https://other.example.com"]}}), ["claude-signin-pkce"]);
+  assert.deepEqual(await failed({resource: {}}), ["claude-signin-metadata", "claude-signin-resource", ...pkce]);
+  assert.deepEqual(await failed({pointer: "https://shop.example.com/missing"}), ["claude-signin-metadata", "claude-signin-resource", ...pkce]);
+
+  const byHand = {...login, registration_endpoint: undefined};
+  assert.match((await check({login: byHand})).summary, /created by hand/);
+  assert.doesNotMatch((await check({login: {...byHand, client_id_metadata_document_supported: true, token_endpoint_auth_methods_supported: ["private_key_jwt"]}})).summary, /created by hand/);
+
+  for (const input of [{login: 503}, {login: 307}, {limited: true}]) {
+    const unsure = await check(input);
+    assert.deepEqual([unsure.failed, unsure.made], [[], 3], "an address that does not answer is unknown, not a fault");
+    assert.match(unsure.summary, /2 could not be made/);
+  }
+  for (const input of [{resource: {...good, authorization_servers: ["https://127.0.0.1/"]}}, {pointer: "https://10.0.0.1/metadata"}]) {
+    const inside = await check(input);
+    assert.ok(inside.asked.every((url) => url.startsWith("https://shop.example.com/")), "never fetches an address inside a network");
+    assert.ok(inside.failed.length);
+  }
+});
+
+test("a server at the root may write its address with or without a slash", async () => {
+  for (const resource of ["https://shop.example.com", "https://shop.example.com/"]) {
+    const send: typeof fetch = async (input) => (String(input).includes("protected-resource") ? Response.json({resource, authorization_servers: ["https://login.example.com"]}) : new Response(null, {status: String(input).includes(".well-known") ? 404 : 401}));
+    const {findings} = (await call("check_mcp_server", {url: "https://shop.example.com"}, send)).structuredContent;
+    assert.equal(findings.find((finding: any) => finding.id === "claude-signin-resource").passed, true, resource);
+  }
+});
+
 test("the server passes every automatic rule it applies to others", () => {
   for (const rule of toolRules) for (const tool of definitions) assert.ok(rule.passes(tool), `${tool.name}: ${rule.text}`);
 });
